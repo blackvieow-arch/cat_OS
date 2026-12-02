@@ -6,10 +6,6 @@
 Ядро — Linux 7.x из Fedora 44. Изменения в live-режиме живут в RAM и
 исчезают после перезагрузки. Установщик появится позже.
 
-> Отдельно в `~/os` лежит учебное ядро MyOS с нуля (Multiboot, GDT/IDT,
-> прерывания). Это два независимых проекта: здесь — практичный
-> дистрибутив, там — эксперимент, как ОС устроена внутри.
-
 ## Что внутри
 
 - 64-битное ядро Linux, загрузка BIOS + EFI через GRUB
@@ -260,7 +256,7 @@ sudo lowram clean  # сбросить page cache (временный эффек�
 - загрузка до `graphical.target`, LightDM автологин `live`
 - LXQt: панель, обои cat_OS, меню, окна
 - `Ctrl+Alt+T` открывает QTerminal, fastfetch запускается сам
-- `uname -a` → `Linux myos 7.3.6-200.fc44.x86_64 ... x86_64 GNU/Linux`
+- `uname -a` → `Linux catos 7.3.6-200.fc44.x86_64 ... x86_64 GNU/Linux`
 - `lsblk -f` → squashfs, ext4 в `/run/rootfsbase`, iso9660 `cat_OS`
 - `mkfs.ext4`, `ntfs-3g`, `ntfsfix`, модуль `ntfs3` на месте
 - `zramctl` → `/dev/zram0`, 472 МБ, zstd — сжатый swap работает
