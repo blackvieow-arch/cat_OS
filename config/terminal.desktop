@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Terminal
+Name[ru]=Терминал
+Comment=QTerminal
+Exec=qterminal
+Icon=utilities-terminal
+Terminal=false
+Categories=System;Utility;

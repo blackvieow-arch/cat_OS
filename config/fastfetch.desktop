@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Fastfetch
+Name[ru]=Fastfetch
+Comment=Show system information
+Comment[ru]=Показать информацию о системе
+Exec=qterminal -e fastfetch
+Icon=utilities-terminal
+Terminal=false
+Categories=System;Utility;

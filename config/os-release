@@ -1,0 +1,13 @@
+NAME="cat_OS"
+VERSION="0.1 (Live)"
+ID=cat_os
+ID_LIKE=fedora
+VERSION_ID=0.1
+PRETTY_NAME="cat_OS 0.1 (Live)"
+ANSI_COLOR="0;36"
+HOME_URL="https://example.invalid/cat-os"
+DOCUMENTATION_URL="https://example.invalid/cat-os/docs"
+SUPPORT_URL="https://example.invalid/cat-os/support"
+BUG_REPORT_URL="https://example.invalid/cat-os/issues"
+LOGO=cat_os
+DEFAULT_HOSTNAME=catos

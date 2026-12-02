@@ -1,0 +1,16 @@
+# Сборка и артефакты (не хранятся в git)
+/out/
+/build/
+/rootfs/
+
+# Сторонние бинарники: качаются отдельно (см. fetch-vendor.sh)
+/vendor/
+
+# Мусор
+*.iso
+*.img
+*.squashfs
+*.log
+*.sha256
+*~
+.DS_Store

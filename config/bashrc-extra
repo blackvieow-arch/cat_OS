@@ -1,0 +1,10 @@
+# MyOS: приветствие и удобные алиасы
+if [ -t 1 ] && command -v fastfetch >/dev/null 2>&1; then
+    fastfetch
+fi
+
+alias ll='ls -alF'
+alias la='ls -A'
+alias ff='fastfetch'
+
+export PS1='\[\e[1;36m\]\u@\h\[\e[0m\]:\[\e[1;34m\]\w\[\e[0m\]\$ '

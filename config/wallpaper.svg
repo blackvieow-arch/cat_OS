@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0d1730"/>
+      <stop offset="100%" stop-color="#05101c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="45%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.38"/>
+      <stop offset="70%" stop-color="#0ea5e9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <ellipse cx="960" cy="500" rx="680" ry="400" fill="url(#glow)"/>
+
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="2">
+    <circle cx="960" cy="500" r="300"/>
+    <circle cx="960" cy="500" r="390"/>
+    <circle cx="960" cy="500" r="480"/>
+  </g>
+
+  <!-- cat ears -->
+  <g fill="#7dd3fc" opacity="0.85">
+    <path d="M 700 380 L 740 300 L 790 375 Z"/>
+    <path d="M 1130 375 L 1180 300 L 1220 380 Z"/>
+  </g>
+
+  <text x="960" y="545" text-anchor="middle"
+        font-family="DejaVu Sans, sans-serif" font-size="170"
+        font-weight="bold" fill="#e6f7ff">cat_OS</text>
+
+  <text x="960" y="615" text-anchor="middle"
+        font-family="DejaVu Sans, sans-serif" font-size="34"
+        fill="#7dd3fc" letter-spacing="10">LINUX · 64-BIT · LIVE</text>
+</svg>

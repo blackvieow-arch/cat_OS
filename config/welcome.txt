@@ -1,0 +1,25 @@
+Добро пожаловать в cat_OS Live 0.1!
+====================================
+
+Это live-система: всё работает с CD/USB.
+С persistent-разделом изменения сохраняются, иначе живут в RAM
+и исчезают после перезагрузки.
+
+Что попробовать:
+  * Терминал        — Ctrl+Alt+T или меню → System → QTerminal
+  * Информация      — fastfetch
+  * Браузеры        — Firefox, Midori, Netsurf
+  * Wi-Fi           — nmtui
+  * Экономия ОЗУ    — lowram status / sudo lowram on
+  * Диски           — pcmanfm-qt; ext4, NTFS, FAT/exFAT
+  * Права root      — sudo -i (пароль не нужен)
+  * Пользователь    — live / пароль live
+
+Полезные команды:
+  lsblk            список дисков
+  fastfetch        сводка о системе
+  uname -a         64-битное ядро Linux
+  nmtui            настройка сети
+  lowram status    кто ест ОЗУ
+
+Установщик появится в следующих версиях.
